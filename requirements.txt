@@ -1,0 +1,16 @@
+# Python 3.11+
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4
+lightgbm>=4.0
+catboost>=1.2
+optuna>=3.4
+scipy>=1.11
+matplotlib>=3.7
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+jupyter>=1.0
+ipykernel>=6.25
+streamlit>=1.38
+altair>=5.0

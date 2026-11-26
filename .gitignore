@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Data: NEVER commit. Scraped listing content may not be redistributed under the
+# source site's Terms of Use, and it includes seller location fields.
+# ---------------------------------------------------------------------------
+data/
+*.csv
+!results/final_holdout.csv
+!docs/data_dictionary.csv
+*.jsonl
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.html
+*.htm
+
+# Trained artefacts: only the final model is published
+models/*
+!models/final_lgbm.txt
+!models/final_lgbm.json
+
+# Documents carrying student enrolment numbers, and exported decks
+docs/*.docx
+docs/*.pdf
+docs/*.pptx
+*.docx
+*.pptx
+*.pdf
+Claude outputs/
+
+# One-off helpers and local copies
+restructure.py
+notebooks/*_backup.ipynb
+notebooks/*-[0-9].ipynb
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets*
+credentials*
+.streamlit/secrets.toml
+
+# Python, Jupyter, editors, OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
