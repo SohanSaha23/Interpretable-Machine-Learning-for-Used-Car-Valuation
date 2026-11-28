@@ -110,11 +110,6 @@ See `results/final_holdout.csv` for the one-time final test. The full experiment
 (`data/v2/experiments.csv`) is kept with the local data. Column meanings are in
 `docs/data_dictionary.csv`.
 
-## Authors
-
-Sohan Saha, Paranthamaselvan B, Tanni Saha Puja.
-Guide: Dinesh Kumar.
-
 ## Data and ethics
 
 Only publicly visible listing information was collected, through the site's published sitemap,
